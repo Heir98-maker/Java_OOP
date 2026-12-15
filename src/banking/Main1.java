@@ -49,13 +49,13 @@ public class Main1 {
         switch (selection){
             case 1:
                 selectedAccount.displayAccountDetails();
-                break;
+                return;
             case 2:
                 selectedAccount.deposit(scanner);
-                break;
+                return;
             case 3:
                 selectedAccount.withdraw(scanner);
-                break;
+                return;
             case 4:
                 System.out.println("Exiting...");
                 break;
@@ -64,6 +64,7 @@ public class Main1 {
                 scanner.close();
                 return;
         }
+    
          
         
     }

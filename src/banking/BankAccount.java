@@ -36,6 +36,8 @@ public class BankAccount {
     int withdraw (Scanner scanner) {
         System.out.println("Enter amount to withdraw: ");
         int amount = scanner.nextInt();
+        scanner.nextLine();
+        scanner.nextLine();
         if (amount > balance ) {
             System.out.println("Insufficient balance. Kindly input a lower amount or deposit first.");
             return balance;
